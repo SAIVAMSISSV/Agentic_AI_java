@@ -1,0 +1,29 @@
+DOCUMENT 1: HEALTH SHIELD POLICY - PRODUCT SUMMARY Document ID: HS-001
+Version: 1.0 Effective date: 01-Apr-2026 Category: Product overview
+======================================================================
+
+1.  Overview Health Shield is a fictional individual and family health
+    insurance product. It helps cover eligible medical expenses arising
+    from covered hospitalization and specified treatments. A
+    policyholder must review the policy schedule, exclusions, limits,
+    and claim conditions before relying on coverage.
+
+2.  Sum insured The available annual sum-insured options are INR
+    300,000, INR 500,000, INR 1,000,000, and INR 2,000,000. The selected
+    amount is shown in the policy schedule. The sum insured is the
+    maximum amount available for covered claims during the policy year,
+    subject to policy terms, sub-limits, deductibles, and exclusions.
+
+3.  Who can be covered An individual policy can cover one adult. A
+    family floater policy can cover up to two adults and two dependent
+    children under this sample product. The policy schedule lists every
+    insured member and their date of birth.
+
+4.  Policy period and renewal The standard policy period is one year.
+    Renewal should be completed on or before the expiry date to avoid a
+    break in coverage. Renewal is subject to the insurer’s applicabl
+    terms and payment of the renewal premium.
+
+5.  Important note This sample summary is not the complete contract. If
+    this summary conflicts with the policy wording or policy schedule,
+    the policy wording and schedule take precedence.

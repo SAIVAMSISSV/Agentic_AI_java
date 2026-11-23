@@ -1,0 +1,39 @@
+DOCUMENT 3: HEALTH SHIELD POLICY - CLAIMS PROCESS Document ID: HS-003
+Version: 1.0 Effective date: 01-Apr-2026 Category: Claims and
+reimbursement
+======================================================================
+
+1.  Cashless pre-authorization For planned hospitalization, the insured
+    should contact the insurer or its authorized claims administrator
+    and submit a cashless pre-authorization request at least 48 hours
+    before admission, where reasonably possible. Cashless treatment is
+    available only at a network hospital and remains subject to
+    approval.
+
+2.  Emergency hospitalization For emergency hospitalization, the insured
+    or a representative should notify the insurer within 24 hours of
+    admission, or as soon as reasonably possible if circumstances
+    prevent earlier notification.
+
+3.  Reimbursement claim documents A reimbursement claim may require:
+
+-   Completed claim form.
+-   Original or digitally accepted hospital bills and payment receipts.
+-   Discharge summary.
+-   Investigation and diagnostic reports.
+-   Prescriptions and pharmacy bills.
+-   Identity and bank account verification documents. The insurer may
+    request additional documents where reasonably required to assess the
+    claim.
+
+4.  Claim submission timeline For this sample policy, reimbursement
+    documents should be submitted within 30 days after discharge. If the
+    insured cannot meet this timeline for a valid reason, the insurer
+    may consider the explanation according to the policy terms.
+
+5.  Claim decision A claim is assessed against coverage, waiting
+    periods, exclusions, limits, and the submitted evidence. Submission
+    of a claim does not guarantee payment. The insurer communicates the
+    decision and, where applicable, the approved amount or reason for
+    denial.
+
