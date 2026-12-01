@@ -4,7 +4,7 @@
 
 <h3 align="center">Building Intelligent AI Applications using Java, Spring AI, LangChain4j, RAG & MCP</h3>
 
-<p align="center"> <img src="https://img.shields.io/badge/Java-21-orange?style=for-the-badge&logo=openjdk(https://img.shields.io/badge/Java-21-orange?style=for-the-badge\&logo=openjdk)">   <img src="[https://img.shields.io/badge/Spring%20Boot-3%2B-brightgreen?style=for-the-badge&logo=springboot](https://img.shields.io/badge/Spring%20Boot-3%2B-brightgreen?style=for-the-badge\&logo=springboot)"> <img src="https://img.shields.io/badge/AI-Agentic%20AI-purple?style=for-the-badge(https://img.shields.io/badge/AI-Agentic%20AI-purple?style=for-the-badge)">  <img src="https://img.shields.io/badge/RAG-Implemented-blue?style=for-the-badge(https://img.shields.io/badge/RAG-Implemented-blue?style=for-the-badge)"> <img src="https://img.shields.io/badge/MCP-Exploring-orange?style=for-the-badge(https://img.shields.io/badge/MCP-Exploring-orange?style=for-the-badge)"> \</p>
+<p align="center"> <img src="https://img.shields.io/badge/Java-21-orange?style=for-the-badge&logo=openjdk(https://img.shields.io/badge/Java-21-orange?style=for-the-badge\&logo=openjdk)"> <img src="https://img.shields.io/badge/Spring%20Boot-3%2B-brightgreen?style=for-the-badge&logo=springboot(https://img.shields.io/badge/Spring%20Boot-3%2B-brightgreen?style=for-the-badge\&logo=springboot)"> <img src="https://img.shields.io/badge/AI-Agentic%20AI-purple?style=for-the-badge(https://img.shields.io/badge/AI-Agentic%20AI-purple?style=for-the-badge)">  <img src="https://img.shields.io/badge/RAG-Implemented-blue?style=for-the-badge(https://img.shields.io/badge/RAG-Implemented-blue?style=for-the-badge)"> <img src="https://img.shields.io/badge/MCP-Exploring-orange?style=for-the-badge(https://img.shields.io/badge/MCP-Exploring-orange?style=for-the-badge)"> </p>
 
 <p align="center">   <b>From traditional Java development to intelligent, autonomous AI-powered applications!</b> \</p>
 
@@ -413,10 +413,10 @@ Let's connect, share knowledge, and build something interesting together!
 </p>
 
 <p align="center">
-&#x20; <a href="https://github.com/SAIVAMSISSV(https://github.com/SAIVAMSISSV)">GitHub Profile\</a> •
-&#x20; <a href="https://github.com/SAIVAMSISSV/Agentic_AI_java(https://github.com/SAIVAMSISSV/Agentic_AI_java)">Project Repository</a>
+&#x20; <a href="https://github.com/SAIVAMSISSV">GitHub Profile</a> •
+&#x20; <a href="https://github.com/SAIVAMSISSV/Agentic_AI_java">Project Repository</a>
 </p>
 
 <p align="center">
-&#x20; <b>🚀 Learn. Build. Experiment. Innovate.\</b>
-\</p>
+&#x20; <b>🚀 Learn. Build. Experiment. Innovate.</b>
+</p>
