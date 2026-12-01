@@ -1,6 +1,8 @@
 package org.example.rag_dynamic_app.config;
 
+import org.example.rag_dynamic_app.Services.AgenticRagAssistant;
 import org.example.rag_dynamic_app.Services.KnowledgeAssistant;
+import org.example.rag_dynamic_app.Services.KnowledgeSearchTool;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -39,6 +41,13 @@ public class Rag_Config {
 	KnowledgeAssistant Assistant(ChatModel chatModel) {
 		   return AiServices.builder(KnowledgeAssistant.class)
 				   .chatModel(chatModel)
+				   .build();
+		}
+	@Bean
+	AgenticRagAssistant agenticRagAssistant(ChatModel chatModel,KnowledgeSearchTool tool) {
+		   return AiServices.builder(AgenticRagAssistant.class)
+				   .chatModel(chatModel)
+				   .tools(tool)
 				   .build();
 		}
 	@Bean
