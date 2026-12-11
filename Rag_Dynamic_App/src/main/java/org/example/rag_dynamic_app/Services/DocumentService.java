@@ -127,6 +127,9 @@ public class DocumentService {
 	                    filename,
 	                    CheckSum
 	        			);
+	        	jdbc.update("""
+	        			
+	        			""");
 	        }
 	        catch (DuplicateKeyException ex)
 	        {
